@@ -1,0 +1,7 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="16" cy="16" r="6" fill="#ff3b30">
+    <animate attributeName="r" values="6;10;6" dur="1.5s" repeatCount="indefinite"></animate>
+    <animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"></animate>
+  </circle>
+  <circle cx="16" cy="16" r="4" fill="#ff3b30"></circle>
+</svg>
